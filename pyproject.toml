@@ -1,0 +1,10 @@
+[project]
+name = "primrec"
+version = "1.0.0"
+description = "Practical application of primitive recursive functions"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
